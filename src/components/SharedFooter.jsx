@@ -50,7 +50,7 @@ export default function SharedFooter() {
         </div>
       </div>
       <div className="footer-bottom">
-        <span className="footer-copy">© {new Date().getFullYear()} elektRo inštalácie. Všetky práva vyhradené.</span>
+        <span className="footer-copy">© {new Date().getFullYear()} Elektro – R s.r.o. Všetky práva vyhradené.</span>
         <a href="/gdpr" onClick={(e) => { e.preventDefault(); window.navigate && window.navigate("/gdpr"); }} className="footer-gdpr-link">Ochrana osobných údajov (GDPR)</a>
       </div>
     </footer>

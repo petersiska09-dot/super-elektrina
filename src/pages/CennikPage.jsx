@@ -233,7 +233,7 @@ const formatPrice = (p) => p.toLocaleString("sk-SK") + " €";
         <div className="c-hero-inner">
           <div className="c-hero-tag">Cenník</div>
           <h1 className="c-hero-h">Transparentné ceny.<br />Žiadne prekvapenia.</h1>
-          <p className="c-hero-sub">Veríme v férové podnikanie. Cena v zmluve je konečná, bez skrytých príplatkov a nepríjemných prekvapení.</p>
+          <p className="c-hero-sub">Veríme vo férové podnikanie, preto sme si pre vás pripravili cenové balíčky najbežnejších inštalácií, aby ste hneď vedeli, čo za svoje peniaze dostanete.</p>
         </div>
       </section>
 
@@ -254,7 +254,7 @@ const formatPrice = (p) => p.toLocaleString("sk-SK") + " €";
         {/* BYTY */}
         {activeTab === "byty" && (
           <>
-            <p className="c-intro">Ceny sú s DPH a zahŕňajú kompletnú elektroinštaláciu vrátane rozvádzača. Príplatok za panel je uvedený samostatne.</p>
+            <p className="c-intro">Ceny bežných elektroinštalácií v bytoch, rozdelené do dvoch kvalitatívnych úrovní Basic a Standard. V prípade, že sa jedná o panelový byt, príplatok je uvedený samostatne pri každom balíčku. Ceny sú s DPH a zahŕňajú kompletnú elektroinštaláciu vrátane materiálu.</p>
             <div className="c-cards">
               {BYTY.map((b, i) => (
                 <div key={i} className="c-card">
@@ -282,7 +282,7 @@ const formatPrice = (p) => p.toLocaleString("sk-SK") + " €";
         {/* RODINNÉ DOMY */}
         {activeTab === "domy" && (
           <>
-            <p className="c-intro">Ceny sú s DPH a zahŕňajú kompletnú elektroinštaláciu vrátane rozvádzača a revíznej správy.</p>
+            <p className="c-intro">Ceny bežných elektroinštalácií v rodinných domoch, rozdelené do dvoch kvalitatívnych úrovní Basic a Standard. Ceny sú s DPH a zahŕňajú kompletnú elektroinštaláciu vrátane materiálu.</p>
             <div className="c-cards c-domy-grid" style={{gridTemplateColumns:"repeat(2,1fr)"}}>
               {DOMY.map((d, i) => (
                 <div key={i} className="c-card">

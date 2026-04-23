@@ -27,8 +27,8 @@ const GUARANTEES = [
   },
   {
     num:"03", title:"Garancia Termínu",
-    short:"10 % za každý deň omeškania.",
-    desc:"Táto garancia zabezpečuje dodržanie termínu realizácie diela. Určený termín, na ktorom sa po vzájomnej dohode zhodneme, zakomponujeme do zmluvy o dielo. Pokiaľ z našej strany pod vplyvom nečakaných okolností príde k nedodržaniu dohodnutého termínu, automaticky máte nárok na zľavu 10 % z celkovej ceny diela za každý deň omeškania.",
+    short:"10 % zľava za omeškanie termínu.",
+    desc:"Táto garancia zabezpečuje dodržanie termínu realizácie diela. Určený termín, na ktorom sa po vzájomnej dohode zhodneme, zakomponujeme do zmluvy o dielo. Pokiaľ z našej strany pod vplyvom nečakaných okolností príde k nedodržaniu dohodnutého termínu, automaticky máte nárok na zľavu 10 % z celkovej ceny diela.",
     detail:"Vďaka uvedenej garancii pre vás nebude problém naplánovať nástup ďalších prác, sťahovanie alebo kolaudáciu. Termín je pre nás záväzok, nie orientačný odhad.",
   },
   {
@@ -256,24 +256,29 @@ return (
           <div className="p-story-tag">Náš príbeh</div>
           <h2 className="p-story-h">Elektroinštalácie<br />sú naša práca.<br />Kvalita náš záväzok.</h2>
           <p className="p-story-text">
-            Firma vznikla v roku 2012 s jednoduchou myšlienkou, robiť elektroinštalácie
-            poctivo, férovane a s garanciou. Začínali sme s rodinnými domami v okolí
-            Malaciek a Stupavy. Dnes realizujeme projekty od Bratislavy po celý západ Slovenska.
+            Naša firma vznikla v roku 2012 ako živnosť nášho zakladateľa Richarda Chovanca.
+            So svojím tímom spolupracovníkov sme sa od začiatku stotožňovali s jednoduchou
+            myšlienkou ponúkať „naše remeslo“ poctivo, férovo a za prijateľnú cenu. Pozorne
+            sme počúvali našich zákazníkov, čo ich v tomto smere trápi, a v roku 2016 sme sa
+            rozhodli transformovať svoje podnikanie na spoločnosť Elektro – R s.r.o. s novým
+            štandardom našich garancií. Ako náš záväzok sme si osvojili rovnicu „náš zákazník
+            = spokojný zákazník“.
           </p>
           <p className="p-story-text">
-            Za viac ako 12 rokov sme dokončili stovky projektov, rodinné domy, bytové komplexy,
-            rekonštrukcie aj Smart inštalácie Loxone. Každý projekt odovzdávame s revíznou správou
-            a 5-ročnou zárukou.
+            Dnes po viac ako 14 rokoch môžeme hrdo prehlásiť „podarilo sa“. Máme za sebou
+            stovky inštalácií a zaujímavé developerské projekty, samozrejme k maximálnej
+            spokojnosti našich klientov.
           </p>
           <p className="p-story-text">
-            Naším cieľom nie je byť najlacnejší. Chceme byť partner, ktorému môžete veriť ,
-            s konečnou cenou v zmluve a termínom, ktorý dodržíme.
+            Za našou prácou si stojíme, a preto sa nebojíme ponúkať 5 ročnú záruku. Do budúcnosti
+            sa pozeráme rovnakou optikou ako doteraz. Naším cieľom naďalej zostáva ponúkať naše
+            služby ochotne, odborne, s vysokou flexibilitou a za prijateľnú cenu.
           </p>
         </div>
         <div className="p-story-img">
           <img src={fotoStory} alt="Realizácia, Jánovce pri jazere" />
           <div className="p-story-badge">
-            <span className="p-story-badge-num">12+</span>
+            <span className="p-story-badge-num">14+</span>
             <span className="p-story-badge-txt">ROKOV SKÚSENOSTÍ</span>
           </div>
         </div>
@@ -284,10 +289,10 @@ return (
       <section className="p-guarantees">
         <div className="p-g-header">
           <div className="p-g-tag">Zmluvné garancie</div>
-          <h2 className="p-g-h">Snažíme sa o rovnosť:<br />náš klient = spokojný klient.</h2>
+          <h2 className="p-g-h">Náš záväzok voči vám!</h2>
           <p className="p-g-sub">
             Na základe našich doterajších skúseností sme pre vás v spolupráci s naším teamom
-            pripravili balík zmluvných garancií. Jednotlivé garancie automaticky získava každý
+            pripravili balík <strong>zmluvných garancií</strong>. Jednotlivé garancie automaticky získava každý
             náš zákazník, ktorý s nami uzatvorí zmluvu o dielo. Pri tvorbe zmienených garancií
             sme vychádzali zo získaných skúseností, nielen od nespokojných zákazníkov iných firiem
             (po ktorých sme realizovali opravy), ale aj z dlhoročnej praxe.
@@ -324,11 +329,15 @@ return (
             Doplnková služba
           </div>
           <div style={{ fontSize: 20, fontWeight: 700, color: "#0F0F0F" }}>
-            Možnosť stavebných prác
+            Možnosť stavebných prác alebo kompletnej výstavby
           </div>
           <p style={{ fontSize: 15, color: "#444", lineHeight: 1.6, margin: 0 }}>
-            V prípade potreby zabezpečíme aj vyspravenie po elektroinštalácii,
-            prípadne kompletnú rekonštrukciu na kľúč. Jeden dodávateľ, jedna zodpovednosť.
+            V roku 2024 sme sa rozhodli rozšíriť našu ponuku služieb o stavebné práce a výstavbu
+            rodinných domov. Pre viac informácií navštívte{" "}
+            <a href="https://www.21cbc.sk" target="_blank" rel="noopener noreferrer"
+               style={{ color: "#6BC644", fontWeight: 700, textDecoration: "none" }}>
+              www.21cbc.sk
+            </a>.
           </p>
         </div>
       </section>
@@ -361,7 +370,7 @@ return (
             { title:"Normy STN", sub:"Aktuálne školenia a orientácia v normách" },
             { title:"Partner LOXONE", sub:"Certifikovaný partner pre Smart inštalácie" },
             { title:"Revízna správa", sub:"Súčasť každej odovzdanej inštalácie" },
-            { title:"5-ročná záruka", sub:"Na všetky realizované elektroinštalácie" },
+            { title:"5 ročná záruka", sub:"Na všetky realizované elektroinštalácie" },
           ].map(c => (
             <div key={c.title} className="p-cert-item">
               <div className="p-cert-icon"><CheckIcon /></div>
@@ -380,7 +389,7 @@ return (
           <div className="p-cta-tag">Kontakt</div>
           <h2 className="p-cta-h">Presvedčte sa sami.</h2>
           <p className="p-cta-sub">
-            Nezáväzná cenová ponuka do 48 hodín. Stačí nám základné info
+            Nezáväzná cenová ponuka. Stačí nám základné info
             o vašom projekte a my sa ozveme so všetkým potrebným.
           </p>
           <a href="/kontakt" onClick={(e)=>{e.preventDefault();window.navigate("/kontakt");}} className="btn-cta-white">Získať cenovú ponuku →</a>

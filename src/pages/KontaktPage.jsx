@@ -232,8 +232,8 @@ const handleChange = e => {
       <section className="k-hero">
         <div className="k-hero-inner">
           <div className="k-hero-tag">Kontakt</div>
-          <h1 className="k-hero-h">Nezáväzná cenová<br />ponuka do 48 hodín.</h1>
-          <p className="k-hero-sub">V prípade akýchkoľvek otázok nás neváhajte kontaktovať.</p>
+          <h1 className="k-hero-h">Tešíme sa<br />na váš dopyt.</h1>
+          <p className="k-hero-sub">Neváhajte nás kontaktovať cez webový formulár alebo mailom.</p>
           <div className="k-hero-contacts">
             <a href="tel:+421911766296" className="k-hero-contact">
               <div className="k-hero-contact-icon"><IconPhone /></div>
@@ -266,24 +266,36 @@ const handleChange = e => {
               Väčšina našich projektov je v Bratislave a okolí.
             </div>
             <div className="k-oblast-tags">
-              {["Bratislava", "Malacky", "Pezinok", "Senec", "Stupava", "Záhorská Bystrica", "Západ Slovenska"].map(t => (
+              {["Bratislava", "Malacky", "Pezinok", "Senec", "Skalica", "Dunajská Streda"].map(t => (
                 <span key={t} className="k-oblast-tag">{t}</span>
               ))}
             </div>
           </div>
 
-          {/* FIREMNÉ ÚDAJE */}
+          {/* SÍDLO + OFFICE */}
           <div style={{marginTop:"24px", background:"#F7F7F5", borderRadius:"12px", padding:"28px 32px"}}>
             <div style={{fontSize:"11px", fontWeight:700, letterSpacing:".12em", textTransform:"uppercase", color:"#D0021B", marginBottom:"16px", display:"flex", alignItems:"center", gap:"8px"}}>
               <span style={{width:"16px", height:"2px", background:"#D0021B", display:"inline-block"}}></span>
-              Firemné údaje
+              Sídlo spoločnosti
             </div>
-            <div style={{fontSize:"15px", fontWeight:700, color:"#0F0F0F", marginBottom:"4px"}}>Richard Chovanec</div>
-            <div style={{fontSize:"13px", color:"#6B6B6B", marginBottom:"16px"}}>Zodpovedná osoba</div>
-            <div style={{display:"grid", gridTemplateColumns:"1fr 1fr", gap:"10px 24px"}}>
+            <div style={{fontSize:"15px", fontWeight:700, color:"#0F0F0F", marginBottom:"4px"}}>Elektro – R s.r.o.</div>
+            <div style={{fontSize:"14px", color:"#444", lineHeight:1.6, marginBottom:"20px"}}>
+              Sládkovičova 12<br />900 31 Stupava
+            </div>
+
+            <div style={{fontSize:"11px", fontWeight:700, letterSpacing:".12em", textTransform:"uppercase", color:"#D0021B", marginBottom:"10px", display:"flex", alignItems:"center", gap:"8px"}}>
+              <span style={{width:"16px", height:"2px", background:"#D0021B", display:"inline-block"}}></span>
+              Office
+            </div>
+            <div style={{fontSize:"14px", color:"#444", lineHeight:1.6, marginBottom:"8px"}}>
+              BC Luxe, Bárdošova 2/A<br />831 01 Bratislava
+            </div>
+            <div style={{fontSize:"13px", color:"#6B6B6B", marginBottom:"20px"}}>Pon–Pia 8:00–16:30</div>
+
+            <div style={{display:"flex", flexDirection:"column", gap:"10px", borderTop:"1px solid #E8E8E4", paddingTop:"16px"}}>
               {[
-                {label:"IČO", val:"44223269"},
-                {label:"DIČ", val:"1080048409"},
+                {label:"Tel", val:"+421 (0)911 766 296"},
+                {label:"Email", val:"superelektrika@superelektrika.sk"},
               ].map(r => (
                 <div key={r.label} style={{display:"flex", flexDirection:"column", gap:"2px"}}>
                   <span style={{fontSize:"11px", fontWeight:600, letterSpacing:".06em", textTransform:"uppercase", color:"#AEAEAE"}}>{r.label}</span>
@@ -291,10 +303,12 @@ const handleChange = e => {
                 </div>
               ))}
             </div>
-            <div style={{display:"flex", flexDirection:"column", gap:"10px", marginTop:"10px"}}>
+
+            <div style={{display:"grid", gridTemplateColumns:"1fr 1fr", gap:"10px 24px", marginTop:"16px", paddingTop:"16px", borderTop:"1px solid #E8E8E4"}}>
               {[
-                {label:"Tel", val:"+421 (0)911 766 296"},
-                {label:"Email", val:"superelektrika@superelektrika.sk"},
+                {label:"IČO", val:"50409450"},
+                {label:"DIČ", val:"2120322105"},
+                {label:"IČ DPH", val:"SK2120322105"},
               ].map(r => (
                 <div key={r.label} style={{display:"flex", flexDirection:"column", gap:"2px"}}>
                   <span style={{fontSize:"11px", fontWeight:600, letterSpacing:".06em", textTransform:"uppercase", color:"#AEAEAE"}}>{r.label}</span>
@@ -312,7 +326,7 @@ const handleChange = e => {
               <div className="k-success-icon"><CheckIcon /></div>
               <div className="k-success-title">Dopyt odoslaný!</div>
               <div className="k-success-text">
-                Ozveme sa vám do 48 hodín.<br />Ďakujeme za dôveru.
+                Ďakujeme za dôveru.<br />Ozveme sa vám čo najskôr.
               </div>
             </div>
           ) : (

@@ -256,14 +256,14 @@ return (
       {/* HERO */}
       <section className="hero">
         <div className="hero-left">
-          <span className="hero-tag">Certifikovaný partner Loxone</span>
+          <span className="hero-tag">Elektro – R s.r.o. · Certifikovaný partner Loxone</span>
           <h1 className="hero-h1">
-            Elektroinštalácie<br />novostavieb.<br />
-            <em>Garantujeme cenu,<br />termín aj kvalitu.</em>
+            Staráme sa o vaše<br />elektroinštalácie.<br />
+            <em>Spoľahnite sa na<br />našu skúsenosť.</em>
           </h1>
           <p className="hero-sub">
-            Od rodinných domov po celé bytové komplexy. Pracujeme
-            na základe zmluvných garancií, cena je konečná, termín záväzný.
+            Od bytov a rodinných domov až po celé bytové komplexy.
+            Pracujeme na základe zmluvných garancií, cena je konečná, termín záväzný.
           </p>
           <div className="hero-btns">
             <a href="/kontakt" onClick={(e)=>{e.preventDefault();window.navigate("/kontakt");}} className="btn-green-lg">Získajte cenovú ponuku</a>
@@ -294,33 +294,6 @@ return (
         ))}
       </div>
 
-      {/* PREČO MY */}
-      <section id="preco-my" className="whyus">
-        <div className="whyus-header">
-          <div className="section-tag">Prečo my</div>
-          <h2 className="section-h">Štyri garancie,<br />ktoré dostávate zmluvne.</h2>
-        </div>
-        <div className="whyus-grid">
-          {GUARANTEES.map(g => (
-            <div key={g.num} className="gc">
-              <span className="gc-num">{g.num}</span>
-              <div className="gc-title">{g.title}</div>
-              <div className="gc-text">{g.text}</div>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* PARTNERS */}
-      <div className="partners-strip">
-        <span className="partners-label">Materiály od</span>
-        <div className="partner-logos">
-          {["Legrand","Draka","EATON","WAGO","Niko","NKT","Kopos","ETI"].map(b => (
-            <span key={b} className="partner-name">{b}</span>
-          ))}
-        </div>
-      </div>
-
       {/* TYPY PROJEKTOV */}
       <div id="sluzby">
         <div className="types-header">
@@ -329,8 +302,8 @@ return (
         </div>
         <div className="types-grid">
           {[
-            { label:"Rodinné domy",     title:"Rodinné domy & Vily",  sub:"Kompletná inštalácia, revízia a odovzdanie. Balíkové ceny, žiadne skryté náklady.", img:rdStock,  href:"/kontakt" },
-            { label:"Bytové domy",      title:"Bytové komplexy",      sub:"Kapacita pre celé bytovky, polyfunkčné objekty a developerské projekty.",           img:bytStock, href:"/kontakt" },
+            { label:"Rodinné domy a byty", title:"Projekty súkromných investorov.", sub:"Kompletná elektroinštalácia, bleskozvody aj NN prípojky.", img:rdStock,  href:"/kontakt" },
+            { label:"Bytové komplexy",     title:"Developerské projekty.",           sub:"Kapacita pre celé bytové domy, radové zástavby a polyfunkčné objekty.", img:bytStock, href:"/kontakt" },
             { label:"Smart inštalácia", title:"Loxone Smart Home",    sub:"Inteligentné ovládanie všetkého z jednej aplikácie. Certifikovaný Loxone partner.", img:smartStockImg, href:"/smart" },
           ].map(t => (
             <a key={t.title} href={t.href} className="type-card">
@@ -364,7 +337,7 @@ return (
             Realizujeme projekty po celom západnom Slovensku. Väčšina našich projektov je v Bratislave a okolí.
           </p>
           <div style={{display:"flex", flexWrap:"wrap", gap:"10px"}}>
-            {["Bratislava","Malacky","Pezinok","Senec","Stupava","Záhorská Bystrica","Západ Slovenska"].map(t => (
+            {["Bratislava","Malacky","Pezinok","Senec","Skalica","Dunajská Streda"].map(t => (
               <span key={t} style={{
                 background:"rgba(76,175,80,0.08)",
                 color:"#6fbf73",
@@ -462,7 +435,7 @@ return (
           <div className="cta-banner-tag">Kontakt</div>
           <h2 className="cta-banner-h">Máte projekt?<br />Napíšte nám.</h2>
           <p className="cta-banner-sub">
-            Nezáväzná cenová ponuka do 48 hodín. Stačí nám základné info
+            Nezáväzná cenová ponuka. Stačí nám základné info
             o vašom projekte a my sa ozveme so všetkým potrebným.
           </p>
           <a href="/kontakt" onClick={(e)=>{e.preventDefault();window.navigate("/kontakt");}} className="btn-cta-white">Napísať nám →</a>

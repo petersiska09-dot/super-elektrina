@@ -20,28 +20,26 @@ const SERVICES = [
     title:"Kompletná elektroinštalácia novostavieb",
     img: sluzbyHeroImg,
     items:[
-      "Rodinné domy, vily a bungalovy",
-      "Bytové domy a polyfunkčné objekty",
-      "Radové zástavby a developerské projekty",
-      "Inštalácia rozvádzačov a elektromerových skríň",
-      "Prípojky NN a bleskozvody",
-      "Verejné osvetlenie",
+      "Rodinné domy, vily a rekreačné objekty",
+      "Byty",
+      "Prevádzky",
+      "Bleskozvody",
+      "NN prípojky",
     ],
     note:"Cenovú ponuku vypracujeme na základe projektovej dokumentácie alebo obhliadky.",
     cta:"/cennik",
     ctaLabel:"Pozrieť cenové balíky",
   },
   {
-    tag:"Bytové domy",
-    title:"Developerské a bytové projekty",
+    tag:"Komerčná zóna",
+    title:"Developerské projekty",
     img: fotoByt,
     items:[
-      "Kapacita pre celé bytové komplexy",
-      "Koordinácia s generálnym dodávateľom",
-      "Sériová realizácia viacerých bytových jednotiek",
-      "Príprava pre Smart inštaláciu Loxone",
-      "Revízne správy pre každú bytovú jednotku",
-      "Flexibilný harmonogram podľa stavebného postupu",
+      "Radová zástavba rodinných domov",
+      "Bytové domy",
+      "Polyfunkčné objekty",
+      "Hotely",
+      "Inžinierske siete, verejné osvetlenie a nabíjacie stanice",
     ],
     note:"Pre developerov ponúkame zmluvné garancie ceny, termínu a kvality pre celý projekt.",
     cta:"/kontakt",
@@ -49,28 +47,27 @@ const SERVICES = [
   },
   {
     tag:"Rekonštrukcie",
-    title:"Rekonštrukcie a obnova budov",
+    title:"Elektroinštalácie pri rekonštrukciách",
     img: fotoRek,
     items:[
-      "Rekonštrukcia elektroinštalácií v existujúcich budovách",
-      "Obnova historických objektov",
-      "Vyspravenie omietok po elektroinštalácii",
-      "Rekonštrukcia na kľúč",
-      "Modernizácia rozvádzačov a istiacich prvkov",
-      "Revízia a certifikácia existujúcej inštalácie",
+      "Obnova historických budov",
+      "Refit stávajúcej inštalácie",
+      "Modernizácia rozvádzačov",
+      "Výmena osvetlenia",
+      "Dátové siete",
     ],
-    note:"Každú rekonštrukciu odovzdávame s revíznou správou podľa noriem STN.",
+    note:"Ku každej rekonštrukcii pristupujeme s citom a dôrazom na detail.",
     cta:"/kontakt",
     ctaLabel:"Dopytovať rekonštrukciu",
   },
 ];
 
 const PROCESS = [
-  { num:"01", title:"Dopyt", desc:"Pošlite nám základné info o projekte, typ stavby, lokalitu a orientačný termín. Odpovieme do 24 hodín." },
+  { num:"01", title:"Dopyt", desc:"Pošlite nám základné info o projekte, typ stavby, lokalitu a orientačný termín." },
   { num:"02", title:"Obhliadka / konzultácia", desc:"Dohodíme obhliadku alebo konzultáciu. Na základe projektovej dokumentácie vypracujeme cenovú ponuku." },
   { num:"03", title:"Zmluva o dielo", desc:"Podpíšeme zmluvu s jasne definovanou cenou, termínom a garanciami. Žiadne prekvapenia." },
   { num:"04", title:"Realizácia", desc:"Pracujeme podľa dohodnutého harmonogramu. Pravidelne vás informujeme o postupe prác." },
-  { num:"05", title:"Revízia a odovzdanie", desc:"Inštaláciu odovzdáme s východiskovou revíznou správou STN a 5-ročnou zárukou." },
+  { num:"05", title:"Revízia a odovzdanie", desc:"Inštaláciu odovzdávame s východiskovou revíznou správou a s 5 ročnou zárukou." },
 ];
 
 
@@ -207,7 +204,7 @@ return (
         <div className="sl-hero-inner">
           <div className="sl-hero-tag">Služby</div>
           <h1 className="sl-hero-h">Elektroinštalácie<br />pre každý projekt.</h1>
-          <p className="sl-hero-sub">Od rodinného domu po celý bytový komplex. Pracujeme poctivo, férovane a s garanciou, cena v zmluve je konečná.</p>
+          <p className="sl-hero-sub">Od rodinného domu po celý bytový komplex. Nebojíme sa žiadnej výzvy, opierame sa o roky skúseností.</p>
         </div>
       </section>
 
@@ -253,7 +250,7 @@ return (
         <div className="sl-cta-inner">
           <div className="sl-cta-tag">Začnime</div>
           <h2 className="sl-cta-h">Máte projekt?<br />Napíšte nám.</h2>
-          <p className="sl-cta-sub">Nezáväzná cenová ponuka do 48 hodín. Stačí nám základné info o vašom projekte.</p>
+          <p className="sl-cta-sub">Nezáväzná cenová ponuka. Stačí nám základné info o vašom projekte.</p>
           <a href="/kontakt" onClick={(e)=>{e.preventDefault();window.navigate("/kontakt");}} className="btn-cta-white">Získať cenovú ponuku →</a>
         </div>
       </section>
